@@ -1,0 +1,37 @@
+
+--  USE studentdb;
+-- CREATE TABLE studentmarks1(
+-- student_id INT,
+-- name VARCHAR(50),
+-- age INT,
+--  marks DECIMAL(5,2));
+
+-- INSERT INTO studentmarks(student_id,name,age,marks)
+-- VALUES
+-- (101,'rakshi',19,89),
+-- (102,'bhavya',20,50),
+-- (103,'harika',21,60),
+-- (104,'raju',20,60);
+-- SELECT*FROM studentmarks;
+-- SELECT name,marks FROM studentmarks;
+--     UPDATE studentmarks 
+--     set marks=30
+--     WHERE student_id=103;
+--     SELECT*FROM studentmarks;
+
+    -- DELETE FROM studentmarks WHERE student_id=103;
+--     SELECT*FROM studentmarks;
+--     ALTER TABLE studentmarks
+--     ADD email VARCHAR(100);
+--     SELECT DISTINCT *FROM studentmarks;
+-- ALTER TABLE studentmarks
+-- MODIFY name VARCHAR(50);
+--   DESC studentmarks;
+
+-- ALTER TABLE studentmarks
+-- RENAME COLUMN name TO student_name;
+-- DESC studentmarks;
+ALTER TABLE studentmarks
+DROP COLUMN email;
+SELECT*FROM studentmarks;
+    
